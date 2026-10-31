@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  WinSparkle update feed for the Razvigor Windows app.
+  Update feed for the Razvigor Windows app.
   The app reads this file from the raw GitHub URL of this repo's main branch
   (see kAppcastUrl in lib/providers/update_provider.dart, in the main razvigor repo).
 
   Release process: add a NEW <item> ABOVE the previous ones for every desktop
-  release, fill in sparkle:dsaSignature with the output of
-  `dart run auto_updater:sign_update installer/output/RazvigorSetup-X.Y.Z.exe`
-  (run from the main razvigor repo checkout) and `length` with the installer
-  size in bytes. See docs/release-process.md in the main razvigor repo.
+  release, fill in sparkle:edSignature and `length` with the output of
+  `.\tool\sign_update.ps1 installer\output\RazvigorSetup-X.Y.Z.exe`
+  (run from the main razvigor repo checkout). See docs/release-process.md in
+  the main razvigor repo.
 -->
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
@@ -16,36 +16,14 @@
     <description>Razvigor desktop updates</description>
     <language>en</language>
     <item>
-      <title>Razvigor 1.1.0</title>
-      <pubDate>Sat, 31 Oct 2026 12:00:00 +0000</pubDate>
-      <enclosure
-        url="https://github.com/v-macuzic/razvigor-releases/releases/download/v1.1.0/RazvigorSetup-1.1.0.exe"
-        sparkle:version="1.1.0"
-        sparkle:os="windows"
-        sparkle:edSignature="TrpVLW9tuzetG16bkhPYhNe/x3BrDKP+ZDfumS8W+kt401Y8zXJB26xzw9Ujz1iZNmi03TsRpopMIe/lHWWBAA=="
-        length="15779233"
-        type="application/octet-stream" />
-    </item>
-    <item>
-      <title>Razvigor 1.0.1</title>
-      <pubDate>Wed, 14 Oct 2026 12:00:00 +0000</pubDate>
-      <enclosure
-        url="https://github.com/v-macuzic/razvigor-releases/releases/download/v1.0.1/RazvigorSetup-1.0.1.exe"
-        sparkle:version="1.0.1"
-        sparkle:os="windows"
-        sparkle:dsaSignature="MD0CHQCROrfHJebvY09Pf4trwjliHVOpU9zDpf/d/xffAhwgej+KXLZVRRDcgCzOi8oL2bKZau+WWuV1BM3G"
-        length="15339842"
-        type="application/octet-stream" />
-    </item>
-    <item>
       <title>Razvigor 1.0.0</title>
-      <pubDate>Fri, 17 Jul 2026 12:00:00 +0000</pubDate>
+      <pubDate>Sat, 31 Oct 2026 12:00:00 +0000</pubDate>
       <enclosure
         url="https://github.com/v-macuzic/razvigor-releases/releases/download/v1.0.0/RazvigorSetup-1.0.0.exe"
         sparkle:version="1.0.0"
         sparkle:os="windows"
-        sparkle:dsaSignature="MDwCHBxDTSFMgIQIPXCzMltw6OE0f5Ydpk3POhyhLVUCHAY/MfWK0vhj1nF9Ife2Z4OdjVPV/qJRpcNjUDM="
-        length="14801692"
+        sparkle:edSignature="1sEDowyjQDgdnuIB/WSbihzFH9M0sLePrCm6pxsvUOT3HzBQ6/WMkIWP2ybkioHdsa8RKjNwuNSlxrlq/U/DDw=="
+        length="15842038"
         type="application/octet-stream" />
     </item>
   </channel>
